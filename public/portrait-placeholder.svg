@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe7df"/>
+      <stop offset="1" stop-color="#e3d8cd"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20304f"/>
+      <stop offset="1" stop-color="#161f33"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="600" fill="url(#bg)"/>
+  <!-- shoulders / suit -->
+  <path d="M110 600c0-120 55-190 140-190s140 70 140 190Z" fill="url(#suit)"/>
+  <path d="M250 410v190" stroke="#f2ede6" stroke-width="26"/>
+  <!-- neck -->
+  <path d="M215 380h70v55c0 20-70 20-70 0Z" fill="#caa985"/>
+  <!-- head -->
+  <ellipse cx="250" cy="300" rx="86" ry="98" fill="#d3b389"/>
+  <!-- hair -->
+  <path d="M164 300c-6-78 44-132 86-132s92 54 86 132c-8-58-40-86-86-86s-78 28-86 86Z" fill="#12100e"/>
+  <circle cx="250" cy="470" r="0.5" fill="#000"/>
+</svg>
